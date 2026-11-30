@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Fibonacci Series"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Prints Fibonacci series up to N terms iteratively."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Intermediate Example 06: Fibonacci Series (iterative)"/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="nextTerm" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter number of terms:&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n &lt;= 0">
+                <then>
+                    <output expression="&quot;Please enter a positive integer.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="a" expression="0"/>
+                    <assign variable="b" expression="1"/>
+                    <assign variable="i" expression="1"/>
+                    <while expression="i &lt;= n">
+                        <output expression="a" newline="True"/>
+                        <assign variable="nextTerm" expression="a + b"/>
+                        <assign variable="a" expression="b"/>
+                        <assign variable="b" expression="nextTerm"/>
+                        <assign variable="i" expression="i + 1"/>
+                    </while>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

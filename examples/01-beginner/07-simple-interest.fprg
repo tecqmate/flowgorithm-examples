@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Simple Interest"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Calculates simple interest and total amount."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Beginner Example 07: Simple Interest"/>
+            <declare name="principal" type="Real" array="False" size=""/>
+            <declare name="rate" type="Real" array="False" size=""/>
+            <declare name="timeYears" type="Real" array="False" size=""/>
+            <declare name="interest" type="Real" array="False" size=""/>
+            <declare name="total" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter principal amount:&quot;" newline="True"/>
+            <input variable="principal"/>
+            <output expression="&quot;Enter annual rate (%):&quot;" newline="True"/>
+            <input variable="rate"/>
+            <output expression="&quot;Enter time in years:&quot;" newline="True"/>
+            <input variable="timeYears"/>
+            <assign variable="interest" expression="(principal * rate * timeYears) / 100"/>
+            <assign variable="total" expression="principal + interest"/>
+            <output expression="&quot;Simple Interest = &quot; &amp; interest" newline="True"/>
+            <output expression="&quot;Total Amount = &quot; &amp; total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

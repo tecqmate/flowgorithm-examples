@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temp/capture artifacts
+*.tmp
+*.bak
+*.log
+cap*.ps1
+uia*.ps1
+
+# Flowgorithm runtime/temp (if any)
+*.autosave

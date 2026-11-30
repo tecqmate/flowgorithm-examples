@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Largest of Three"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Finds the largest of three numbers."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Beginner Example 08: Largest of Three Numbers"/>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Real" array="False" size=""/>
+            <declare name="c" type="Real" array="False" size=""/>
+            <declare name="largest" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter first number:&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Enter second number:&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;Enter third number:&quot;" newline="True"/>
+            <input variable="c"/>
+            <assign variable="largest" expression="a"/>
+            <if expression="b &gt; largest">
+                <then>
+                    <assign variable="largest" expression="b"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="c &gt; largest">
+                <then>
+                    <assign variable="largest" expression="c"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="&quot;Largest = &quot; &amp; largest" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

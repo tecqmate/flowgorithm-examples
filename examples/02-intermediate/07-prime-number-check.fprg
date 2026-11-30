@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Prime Number Check"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Checks whether a number is prime."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Intermediate Example 07: Prime Number Check"/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="isPrime" type="Boolean" array="False" size=""/>
+            <output expression="&quot;Enter an integer:&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n &lt;= 1">
+                <then>
+                    <assign variable="isPrime" expression="false"/>
+                </then>
+                <else>
+                    <assign variable="isPrime" expression="true"/>
+                    <assign variable="i" expression="2"/>
+                    <while expression="i * i &lt;= n and isPrime">
+                        <if expression="n % i == 0">
+                            <then>
+                                <assign variable="isPrime" expression="false"/>
+                            </then>
+                            <else/>
+                        </if>
+                        <assign variable="i" expression="i + 1"/>
+                    </while>
+                </else>
+            </if>
+            <if expression="isPrime">
+                <then>
+                    <output expression="n &amp; &quot; is prime&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="n &amp; &quot; is not prime&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

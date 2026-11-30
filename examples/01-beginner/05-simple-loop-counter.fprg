@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Simple Loop Counter"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Counts from 1 to N using a while loop."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Beginner Example 05: Simple Loop Counter"/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="counter" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter N:&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="counter" expression="1"/>
+            <while expression="counter &lt;= n">
+                <output expression="counter" newline="True"/>
+                <assign variable="counter" expression="counter + 1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

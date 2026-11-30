@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Area of Rectangle"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Calculates the area of a rectangle."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Beginner Example 03: Area of Rectangle"/>
+            <declare name="length" type="Real" array="False" size=""/>
+            <declare name="width" type="Real" array="False" size=""/>
+            <declare name="area" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter length:&quot;" newline="True"/>
+            <input variable="length"/>
+            <output expression="&quot;Enter width:&quot;" newline="True"/>
+            <input variable="width"/>
+            <assign variable="area" expression="length * width"/>
+            <output expression="&quot;Area = &quot; &amp; area" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
