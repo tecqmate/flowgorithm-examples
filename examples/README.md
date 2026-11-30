@@ -1,13 +1,13 @@
 # Flowgorithm Examples
 
-This directory contains Flowgorithm (`.fprg`) examples organized by difficulty. Each example has a matching `.png` screenshot and is documented in its level README.
+This directory contains Flowgorithm (`.fprg`) examples organized by difficulty. Each example should have a matching `.png` screenshot and is documented in its level README.
 
 ## Levels
 
 | Level | Folder | Focus | Prerequisites | Examples |
 |-------|--------|-------|---------------|----------|
-| Beginner | [`01-beginner/`](./01-beginner/) | I/O, variables, decisions, loops | None | 5 |
-| Intermediate | [`02-intermediate/`](./02-intermediate/) | Accumulators, arrays, menus, strings | Beginner | 5 |
+| Beginner | [`01-beginner/`](./01-beginner/) | I/O, variables, decisions, loops, basic math | None | 8 |
+| Intermediate | [`02-intermediate/`](./02-intermediate/) | Accumulators, arrays, menus, strings, search/prime/series | Beginner | 8 |
 | Advanced | [`03-advanced/`](./03-advanced/) | Search, sort, recursion, 2D arrays, stack | Intermediate | 5 |
 | Tricky | [`04-tricky/`](./04-tricky/) | Pitfalls and defensive patterns | Beginner+ | 8 |
 

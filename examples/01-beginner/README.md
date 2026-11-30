@@ -7,7 +7,7 @@ Foundational Flowgorithm examples for first-time learners.
 ## Concepts Covered
 - Output/Input, variables, assignment
 - Basic arithmetic expressions
-- If/Else decisions and modulus
+- If/Else decisions and comparisons
 - While loops and counters
 
 ## Examples
@@ -19,6 +19,9 @@ Foundational Flowgorithm examples for first-time learners.
 | 03 | `03-area-of-rectangle.fprg` | Calculate rectangle area | `5, 4` | `Area = 20` | decimals, zero | Real, expressions | ![Area of rectangle flowchart](./03-area-of-rectangle.png) |
 | 04 | `04-even-or-odd.fprg` | Check even/odd | `7` | `Odd` | `0`, negative | If/Else, `%` | ![Even or odd flowchart](./04-even-or-odd.png) |
 | 05 | `05-simple-loop-counter.fprg` | Count 1..N | `5` | `1..5` | `0`, `1` | While, counter | ![Simple loop counter flowchart](./05-simple-loop-counter.png) |
+| 06 | `06-temperature-converter.fprg` | Convert Celsius to Fahrenheit | `0` | `Fahrenheit = 32` | negative, decimals | Real, formula | ![Temperature converter flowchart](./06-temperature-converter.png) |
+| 07 | `07-simple-interest.fprg` | Calculate simple interest | `1000, 5, 2` | `Interest=100, Total=1100` | zero values | Real, multi-step | ![Simple interest flowchart](./07-simple-interest.png) |
+| 08 | `08-largest-of-three.fprg` | Find largest of three | `3, 9, 5` | `Largest = 9` | equal values, negatives | Comparisons | ![Largest of three flowchart](./08-largest-of-three.png) |
 
 ## Try It / Edge Cases
 - **B01:** Change the message; add a second output line.
@@ -26,6 +29,9 @@ Foundational Flowgorithm examples for first-time learners.
 - **B03:** Try decimal length/width; what should happen if input is negative?
 - **B04:** Test `0`, `-2`, `-3`; confirm modulus behavior.
 - **B05:** Test `N=0` (should print nothing) and `N=1`.
+- **B06:** Test `100C`, `-40C`, decimal values.
+- **B07:** Test zero rate/time and decimal inputs.
+- **B08:** Test equal numbers and all negatives.
 
 ## Exercises
 See [Beginner Exercises](../../exercises/01-beginner/README.md) for practice tasks and challenge extensions.

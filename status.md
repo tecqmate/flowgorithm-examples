@@ -27,8 +27,8 @@
 ├── .github/workflows/validate.yml
 ├── examples/
 │   ├── README.md
-│   ├── 01-beginner/        # 5 .fprg + 5 .png + README
-│   ├── 02-intermediate/    # 5 .fprg + 5 .png + README
+│   ├── 01-beginner/        # 8 .fprg + 8 .png + README
+│   ├── 02-intermediate/    # 8 .fprg + 8 .png + README
 │   ├── 03-advanced/        # 5 .fprg + 5 .png + README
 │   └── 04-tricky/          # 8 .fprg + 8 .png + README
 ├── exercises/
@@ -53,23 +53,23 @@
 |------|--------|-------|
 | `status.md` | Complete | Master tracker; update on every future content change |
 | `README.md` | Complete | Overview, structure, verification, maintenance commands |
-| `examples/01-beginner` | Complete | 5 `.fprg` + 5 `.png` + enriched README |
-| `examples/02-intermediate` | Complete | 5 `.fprg` + 5 `.png` + enriched README |
+| `examples/01-beginner` | Complete | 8 `.fprg` + 8 `.png` + enriched README |
+| `examples/02-intermediate` | Complete | 8 `.fprg` + 8 `.png` + enriched README |
 | `examples/03-advanced` | Complete | 5 `.fprg` + 5 `.png` + enriched README (recursive function) |
-| `examples/04-tricky` | Complete | 8 `.fprg` + 8 `.png` + enriched README (added bounds/float/precedence) |
-| `exercises/` | Complete | Level-based practice/challenge sets |
-| `tests/runtime-test-matrix.md` | Complete | Sample I/O + edge cases; runtime execution status tracked |
+| `examples/04-tricky` | Complete | 8 `.fprg` + 8 `.png` + enriched README |
+| `exercises/` | Complete | Level-based practice/challenge sets updated for new examples |
+| `tests/runtime-test-matrix.md` | Complete | Sample I/O + edge cases for all 29 examples; runtime status tracked |
 | `scripts/` + CI | Complete | `validate_repo.py`, screenshot helpers, GitHub Actions validation |
-| `knowledge-base` | Complete | 6 docs + index; cross-linked to examples |
-| `user-guide` | Complete | 4 docs + index; includes verification/contribution guidance |
+| `knowledge-base` | Complete | 6 docs + index; restored/recreated and cross-linked |
+| `user-guide` | Complete | 4 docs + index |
 | `blog` | Complete | 3 drafts cross-linked to examples/KB |
 
 ## Verification
 
 - [x] Folder/file structure created as documented
-- [x] All 23 `.fprg` files parse as XML; all contain `Main` (recursive example also contains `Fib`)
-- [x] All 23 `.fprg` files have matching `.png` screenshots in the same folder
-- [x] Opened examples in local Flowgorithm GUI (`C:\Users\admin\Documents\Flowgorithm\Flowgorithm.exe`) and captured chart screenshots (window capture; native export script included as best-effort)
+- [x] All 29 `.fprg` files parse as XML; all contain `Main` (recursive example also contains `Fib`)
+- [x] All 29 `.fprg` files have matching `.png` screenshots in the same folder
+- [x] New examples opened in local Flowgorithm GUI (`C:\Users\admin\Documents\Flowgorithm\Flowgorithm.exe`) and screenshots captured
 - [x] `python scripts/validate_repo.py` passes (XML, required files, screenshot presence, markdown links, status sections)
 - [ ] **Manual runtime smoke test in Flowgorithm**: execute each example using [tests/runtime-test-matrix.md](./tests/runtime-test-matrix.md) and mark Pass/Fail. Screenshots confirm load/render, not runtime correctness.
 
@@ -91,18 +91,19 @@
 - Inspected repository: empty git repo (no commits yet), no project files.
 - Created `status.md` first as master tracker.
 - Added `README.md`, full folder structure, 20 `.fprg` examples across 4 levels, knowledge base (6 docs), user guide (4 docs), and blog drafts (3 posts).
-- Verified all `.fprg` files parse as XML and have expected function names.
 
 ### 2026-11-30 - Flowgorithm GUI screenshots
 - Located local Flowgorithm install: `C:\Users\admin\Documents\Flowgorithm\Flowgorithm.exe`.
-- Automated GUI open + window capture via PowerShell/Win32; generated PNG screenshots for all 20 `.fprg` files.
+- Automated GUI open + window capture via PowerShell/Win32; generated PNG screenshots.
 
 ### 2026-11-30 - Quality pass (approved full scope)
-- Added repo polish: `LICENSE`, `CONTRIBUTING.md`, `CHANGELOG.md`, `.gitignore`, GitHub Actions validation workflow.
-- Added `tests/runtime-test-matrix.md` with sample I/O and edge cases for all examples.
-- Added `exercises/` for all levels.
-- Added 3 tricky examples: array bounds, floating-point comparison, operator precedence (with screenshots).
-- Enriched level/example READMEs with visuals, edge cases, concept links, and consistent tables.
-- Added scripts: `scripts/validate_repo.py`, `scripts/capture-window-screenshots.ps1`, `scripts/export-native-images.ps1`.
-- Validation passed: `23 .fprg` XML-parse OK, matching PNGs present, markdown links checked, status sections present.
-- Remaining gap: manual runtime I/O smoke test in Flowgorithm GUI (tracked in test matrix).
+- Added repo polish, exercises, runtime test matrix, scripts/CI, tricky examples, docs cross-links.
+- Validation passed at 23 `.fprg`.
+
+### 2026-11-30 - More examples & fixes
+- Identified missing `knowledge-base/` files and 6 missing screenshots from previous partial commit; restored/recreated knowledge base docs.
+- Added 6 new examples with screenshots:
+  - Beginner: `06-temperature-converter`, `07-simple-interest`, `08-largest-of-three`
+  - Intermediate: `06-fibonacci-series`, `07-prime-number-check`, `08-linear-search`
+- Updated level READMEs, `examples/README.md`, exercises, runtime test matrix, and status.
+- Validation passed: `29 .fprg` files validated; docs/links/screenshots checked.
