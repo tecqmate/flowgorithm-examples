@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Array Index Out Of Bounds"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Shows safe array index checking."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Tricky Example 06: Array index out of bounds"/>
+            <comment text="Pitfall: accessing arr[size] or negative index. Valid indices are 0..size-1."/>
+            <declare name="arr" type="Integer" array="True" size="5"/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="index" type="Integer" array="False" size=""/>
+            <assign variable="i" expression="0"/>
+            <while expression="i &lt; 5">
+                <assign variable="arr[i]" expression="(i + 1) * 10"/>
+                <assign variable="i" expression="i + 1"/>
+            </while>
+            <output expression="&quot;Array has 5 elements (indices 0-4)&quot;" newline="True"/>
+            <output expression="&quot;Enter index to read:&quot;" newline="True"/>
+            <input variable="index"/>
+            <if expression="index &gt;= 0 and index &lt; 5">
+                <then>
+                    <output expression="&quot;Value at &quot; &amp; index &amp; &quot; = &quot; &amp; arr[index]" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Error: index out of bounds. Valid range is 0 to 4.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Integer Division Gotcha"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Shows difference between integer and real division."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Tricky Example 02: Integer division gotcha"/>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="intResult" type="Integer" array="False" size=""/>
+            <declare name="realResult" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter integer A:&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;Enter integer B (non-zero):&quot;" newline="True"/>
+            <input variable="b"/>
+            <if expression="b == 0">
+                <then>
+                    <output expression="&quot;Division by zero is not allowed.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="intResult" expression="a / b"/>
+                    <assign variable="realResult" expression="ToReal(a) / ToReal(b)"/>
+                    <output expression="&quot;Integer variables: A / B = &quot; &amp; intResult" newline="True"/>
+                    <output expression="&quot;Real conversion: ToReal(A)/ToReal(B) = &quot; &amp; realResult" newline="True"/>
+                    <output expression="&quot;Lesson: Integer division truncates the fractional part.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

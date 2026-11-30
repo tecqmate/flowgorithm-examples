@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Sentinel Value Handling"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Reads numbers until -1 sentinel and computes summary."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Tricky Example 05: Sentinel value handling"/>
+            <comment text="Pitfall: processing the sentinel value as data. Check before adding/counting."/>
+            <declare name="num" type="Integer" array="False" size=""/>
+            <declare name="sum" type="Integer" array="False" size=""/>
+            <declare name="count" type="Integer" array="False" size=""/>
+            <declare name="avg" type="Real" array="False" size=""/>
+            <assign variable="sum" expression="0"/>
+            <assign variable="count" expression="0"/>
+            <output expression="&quot;Enter numbers, -1 to stop:&quot;" newline="True"/>
+            <input variable="num"/>
+            <while expression="num != -1">
+                <assign variable="sum" expression="sum + num"/>
+                <assign variable="count" expression="count + 1"/>
+                <input variable="num"/>
+            </while>
+            <if expression="count == 0">
+                <then>
+                    <output expression="&quot;No data entered (only sentinel).&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="avg" expression="ToReal(sum) / ToReal(count)"/>
+                    <output expression="&quot;Count = &quot; &amp; count" newline="True"/>
+                    <output expression="&quot;Sum = &quot; &amp; sum" newline="True"/>
+                    <output expression="&quot;Average = &quot; &amp; avg" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

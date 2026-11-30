@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Floating Point Comparison"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Demonstrates floating-point comparison pitfalls and epsilon approach."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Tricky Example 07: Floating-point comparison"/>
+            <comment text="Pitfall: direct equality on Real values can be unsafe due to representation/rounding."/>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Real" array="False" size=""/>
+            <declare name="diff" type="Real" array="False" size=""/>
+            <declare name="epsilon" type="Real" array="False" size=""/>
+            <assign variable="a" expression="0.1 + 0.2"/>
+            <assign variable="b" expression="0.3"/>
+            <assign variable="epsilon" expression="0.0001"/>
+            <output expression="&quot;a = 0.1 + 0.2 = &quot; &amp; a" newline="True"/>
+            <output expression="&quot;b = 0.3 = &quot; &amp; b" newline="True"/>
+            <if expression="a == b">
+                <then>
+                    <output expression="&quot;Direct comparison: equal&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Direct comparison: NOT equal (pitfall)&quot;" newline="True"/>
+                </else>
+            </if>
+            <if expression="a &gt; b">
+                <then>
+                    <assign variable="diff" expression="a - b"/>
+                </then>
+                <else>
+                    <assign variable="diff" expression="b - a"/>
+                </else>
+            </if>
+            <if expression="diff &lt;= epsilon">
+                <then>
+                    <output expression="&quot;Epsilon comparison: equal within &quot; &amp; epsilon" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Epsilon comparison: different&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

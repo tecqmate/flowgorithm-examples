@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Operator Precedence"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Shows how operator precedence affects results."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Tricky Example 08: Operator precedence"/>
+            <comment text="Pitfall: assuming left-to-right evaluation. Use parentheses for clarity."/>
+            <declare name="result1" type="Integer" array="False" size=""/>
+            <declare name="result2" type="Integer" array="False" size=""/>
+            <declare name="result3" type="Boolean" array="False" size=""/>
+            <assign variable="result1" expression="2 + 3 * 4"/>
+            <assign variable="result2" expression="(2 + 3) * 4"/>
+            <assign variable="result3" expression="5 &gt; 3 and 2 &gt; 4 or 1 == 1"/>
+            <output expression="&quot;2 + 3 * 4 = &quot; &amp; result1 &amp; &quot; (multiplication first)&quot;" newline="True"/>
+            <output expression="&quot;(2 + 3) * 4 = &quot; &amp; result2 &amp; &quot; (parentheses change order)&quot;" newline="True"/>
+            <output expression="&quot;5 &gt; 3 and 2 &gt; 4 or 1 == 1 = &quot; &amp; result3" newline="True"/>
+            <output expression="&quot;Lesson: use parentheses when intent matters.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="Off By One Loop"/>
+        <attribute name="authors" value="Flowgorithm Examples"/>
+        <attribute name="about" value="Demonstrates correct loop bounds to avoid off-by-one errors."/>
+        <attribute name="saved" value="2026-11-30"/>
+        <attribute name="created" value="2026-11-30"/>
+        <attribute name="edited" value="2026-11-30"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="Tricky Example 01: Off-by-one loop"/>
+            <comment text="Goal: print exactly 1..N. Common bug: using i &lt; N or starting at 0 incorrectly."/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <output expression="&quot;Enter N:&quot;" newline="True"/>
+            <input variable="n"/>
+            <output expression="&quot;Correct output (1 to N):&quot;" newline="True"/>
+            <assign variable="i" expression="1"/>
+            <while expression="i &lt;= n">
+                <output expression="i" newline="True"/>
+                <assign variable="i" expression="i + 1"/>
+            </while>
+            <output expression="&quot;Note: i &lt; n would miss N; i starting at 0 could add an extra/shifted value.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
